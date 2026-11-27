@@ -19,6 +19,7 @@ import { searchHistories, SportHistory } from "./data/history";
 import Timeline from "./components/Timeline";
 import Legends from "./components/Legends";
 import Achievements from "./components/Achievements";
+import UpdatePrompt from "./components/UpdatePrompt";
 import { dailySupported, loadDaily, onDailyTap, pickDailyFact, refreshDaily, setDaily } from "./utils/dailyFact";
 
 type ViewMode = "random" | "search" | "browse" | "quiz" | "favorites" | "today" | "timeline" | "legends" | "history";
@@ -646,6 +647,9 @@ export default function App() {
 
       {/* === ACHIEVEMENTS MODAL === */}
       {showAchievements && <Achievements onClose={() => setShowAchievements(false)} />}
+
+      {/* === AKTUALIZACJE Z GOOGLE PLAY + CO NOWEGO === */}
+      <UpdatePrompt />
     </div>
   );
 }

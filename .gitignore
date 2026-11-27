@@ -6,3 +6,8 @@ dist-cap
 *.jks
 *.keystore
 keystore.properties
+
+# Zbudowane paczki do Google Play
+wydanie/
+*.aab
+*.apk
